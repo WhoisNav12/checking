@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/kitchencatalogue.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>Vanity Cabinets — Kitchen For Life</title>
+</head>
+<body>
+  <!-- Navbar (reuse exactly) -->
+  <nav class="navbar" role="navigation" aria-label="Main">
+    <!-- Logo -->
+    <div class="logo">
+      <a href="index.html"><img src="images/KFL - Logo.png" alt="Kitchen For Life logo"></a>
+    </div>
+
+    <!-- Hamburger (mobile only) -->
+    <button class="hamburger" aria-label="Toggle menu" aria-controls="primary-menu" aria-expanded="false">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+
+    <!-- Menu -->
+    <div id="primary-menu" class="menu" role="menubar">
+      <div class="menu-item"><a href="index.html" role="menuitem">Home</a></div>
+      <div class="menu-item"><a href="about.html" role="menuitem">About</a></div>
+      <div class="menu-item has-dropdown">
+        <a class="dropdown-toggle active" role="menuitem" aria-haspopup="true" aria-expanded="false">Services</a>
+        <div class="dropdown" role="menu">
+          <div class="dropdown-inner">
+            <div class="dropdown-column">
+              <a href="services.html"><h4>All Services</h4></a>
+              <a href="kitchen.catalogue.html">Kitchens</a>
+              <a href="wardrobe.catalogue.html">Wardrobes</a>
+              <a href="cabinet.catalogue.html">Vanity Cabinets</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="menu-item"><a href="gallery.html" role="menuitem">Gallery</a></div>
+      <div><a href="contact.html" role="menuitem" class="contact-btn">Contact</a></div>
+    </div>
+  </nav>
+
+  <section class="catalog-hero fade-up" aria-label="Vanity cabinets intro">
+    <div class="catalog-hero__inner">
+      <h1 class="catalog-hero__title">Vanity Cabinets</h1>
+      <p class="catalog-hero__sub">
+        Bathroom vanities built for daily use — durable tops, smart storage, and finishes that elevate your routine.
+      </p>
+    </div>
+  </section>
+
+  <!-- Filters -->
+  <div class="catalog-filters fade-up" role="tablist" aria-label="Vanity cabinet filters">
+    <button class="pill is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+    <button class="pill" data-filter="floating" role="tab">Floating</button>
+    <button class="pill" data-filter="freestanding" role="tab">Freestanding</button>
+    <button class="pill" data-filter="double" role="tab">Double</button>
+    <button class="pill" data-filter="single" role="tab">Single</button>
+    <button class="pill" data-filter="mirror" role="tab">Mirror Cabinets</button>
+  </div>
+
+  <!-- Grid -->
+  <section class="catalog-grid fade-up" aria-label="Vanity cabinet catalogue list">
+    <!-- Floating -->
+    <article class="catalog-card" data-cat="floating modern">
+      <div class="catalog-card__media">
+        <img src="images/KC1.png" alt="Floating vanity cabinet with wall-mounted design and underglow lighting">
+      </div>
+      <div class="catalog-card__body">
+        <h3 class="catalog-card__title">Floating Aura</h3>
+        <p class="catalog-card__text">
+          Wall-mounted vanities for a light, airy look — easy floor cleaning, integrated lighting, and concealed plumbing.
+        </p>
+        <div class="catalog-card__foot">
+          <a class="pill pill--dark" href="pdf/cabinet-floating-aura.pdf" target="_blank" rel="noopener">View Catalogue</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Freestanding -->
+    <article class="catalog-card" data-cat="freestanding classic">
+      <div class="catalog-card__media">
+        <img src="images/KC2.png" alt="Freestanding vanity cabinet with framed doors and stone countertop">
+      </div>
+      <div class="catalog-card__body">
+        <h3 class="catalog-card__title">Timber Freestanding</h3>
+        <p class="catalog-card__text">
+          Classic frames with generous drawers and doors, paired with durable stone or solid-surface countertops.
+        </p>
+        <div class="catalog-card__foot">
+          <a class="pill pill--dark" href="pdf/cabinet-freestanding-timber.pdf" target="_blank" rel="noopener">View Catalogue</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Double -->
+    <article class="catalog-card" data-cat="double modern">
+      <div class="catalog-card__media">
+        <img src="images/KC3.png" alt="Double-sink vanity with wide drawers and divider organizers">
+      </div>
+      <div class="catalog-card__body">
+        <h3 class="catalog-card__title">Dual Suite</h3>
+        <p class="catalog-card__text">
+          Two basins, one clean silhouette — soft-close drawers, dividers, and power outlets for shared spaces.
+        </p>
+        <div class="catalog-card__foot">
+          <a class="pill pill--dark" href="pdf/cabinet-double-dual-suite.pdf" target="_blank" rel="noopener">View Catalogue</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Single -->
+    <article class="catalog-card" data-cat="single minimal">
+      <div class="catalog-card__media">
+        <img src="images/KC4.png" alt="Single compact vanity cabinet with slim profile for small bathrooms">
+      </div>
+      <div class="catalog-card__body">
+        <h3 class="catalog-card__title">Slimline Single</h3>
+        <p class="catalog-card__text">
+          Compact footprints with full-depth storage — ideal for guest baths and apartments, without sacrificing function.
+        </p>
+        <div class="catalog-card__foot">
+          <a class="pill pill--dark" href="pdf/cabinet-single-slimline.pdf" target="_blank" rel="noopener">View Catalogue</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Mirror Cabinets -->
+    <article class="catalog-card" data-cat="mirror modern">
+      <div class="catalog-card__media">
+        <img src="images/KC5.png" alt="Mirror cabinet with integrated LED lighting and hidden shelving">
+      </div>
+      <div class="catalog-card__body">
+        <h3 class="catalog-card__title">Mirror+Storage</h3>
+        <p class="catalog-card__text">
+          Backlit mirrors with hidden shelving, demister options, and charging ports for everyday convenience.
+        </p>
+        <div class="catalog-card__foot">
+          <a class="pill pill--dark" href="pdf/cabinet-mirror-storage.pdf" target="_blank" rel="noopener">View Catalogue</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Flexible (appears under multiple filters) -->
+    <article class="catalog-card" data-cat="floating freestanding single double mirror">
+      <div class="catalog-card__media">
+        <img src="images/KC6.png" alt="Modular vanity cabinet system mixing drawers, open shelves, and mirror cabinets">
+      </div>
+      <div class="catalog-card__body">
+        <h3 class="catalog-card__title">Modular Bath System</h3>
+        <p class="catalog-card__text">
+          Mix-and-match modules — drawers, open shelves, side towers, and mirror units to fit any bathroom layout.
+        </p>
+        <div class="catalog-card__foot">
+          <a class="pill pill--dark" href="pdf/cabinet-modular-bath-system.pdf" target="_blank" rel="noopener">View Catalogue</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- === Footer === -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="site-footer__inner">
+      <!-- Column 1: Brand -->
+      <div class="footer-col footer-col--brand">
+        <img class="footer-logo" src="images/logo.png" alt="Kitchen For Life logo">
+        <p class="footer-tagline">Design. Build. Install.</p>
+
+        <address class="footer-address">
+          Building 1234, Road 5678, Manama, Bahrain<br>
+          Sun–Thu: 9:00–18:00
+        </address>
+
+        <div class="footer-social" aria-label="Social links">
+          <a href="#" aria-label="Instagram" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" aria-label="WhatsApp" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <!-- Column 2: Company -->
+      <nav class="footer-col" aria-label="Company">
+        <h4 class="footer-title">Company</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="#">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Column 3: Services -->
+      <nav class="footer-col" aria-label="Services">
+        <h4 class="footer-title">Services</h4>
+        <ul class="footer-links">
+          <li><a href="#kitchens">Kitchens</a></li>
+          <li><a href="#wardrobes">Wardrobes</a></li>
+          <li><a href="#vanities">Vanity Cabinets</a></li>
+        </ul>
+      </nav>
+
+      <!-- Column 4: Contact -->
+      <div class="footer-col">
+        <h4 class="footer-title">Contact</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+97300000000"><i class="fa-solid fa-phone"></i> +973 0000 0000</a></li>
+          <li><a href="mailto:hello@k4l.example"><i class="fa-solid fa-envelope"></i> hello@k4l.example</a></li>
+          <li><a href="#" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="site-footer__bottom">
+      <p>© <span id="year"></span> Kitchen For Life — Made with ❤️ in 🇧🇭</p>
+      <a href="#" class="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+        <span>Top</span>
+      </a>
+    </div>
+  </footer>
+
+  <script>
+  (() => {
+    // Filter logic
+    const filterBar = document.querySelector('.catalog-filters');
+    const cards = Array.from(document.querySelectorAll('.catalog-card'));
+    filterBar.addEventListener('click', (e) => {
+      const btn = e.target.closest('.pill');
+      if (!btn) return;
+
+      // Active state
+      filterBar.querySelectorAll('.pill').forEach(b => b.classList.remove('is-active'));
+      btn.classList.add('is-active');
+
+      const key = btn.dataset.filter;
+      cards.forEach(card => {
+        if (key === 'all') { card.style.display = ''; return; }
+        const cats = (card.dataset.cat || '').toLowerCase().split(/\s+/);
+        card.style.display = cats.includes(key) ? '' : 'none';
+      });
+    });
+
+    // Simple fade-up on reveal
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('is-visible');
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.fade-up').forEach(el => io.observe(el));
+  })();
+
+  (function(){
+    const body   = document.body;
+    const burger = document.querySelector('.hamburger');
+    const menu   = document.getElementById('primary-menu');
+
+    // Toggle whole menu (mobile)
+    burger.addEventListener('click', () => {
+      const open = body.classList.toggle('nav-open');
+      burger.setAttribute('aria-expanded', open);
+    });
+
+    // Close on ESC
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && body.classList.contains('nav-open')) {
+        body.classList.remove('nav-open');
+        burger.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    // Mobile accordion for dropdowns — first tap opens, second tap navigates
+    const mq = window.matchMedia('(max-width: 850px)');
+    menu.addEventListener('click', (e) => {
+      const toggle = e.target.closest('.dropdown-toggle');
+      if (!toggle) return;            // Not the Services toggle
+
+      if (!mq.matches) {
+        // Desktop: let it behave like a normal link
+        return;
+      }
+
+      const item   = toggle.closest('.has-dropdown');
+      const isOpen = item.classList.contains('open');
+
+      if (!isOpen) {
+        // FIRST TAP (closed): open the accordion, don't navigate
+        e.preventDefault();
+        // Optionally close any other open dropdowns
+        menu.querySelectorAll('.has-dropdown.open').forEach(el => {
+          if (el !== item) el.classList.remove('open');
+        });
+        item.classList.add('open');
+        toggle.setAttribute('aria-expanded', 'true');
+      } else {
+        // SECOND TAP (already open): allow navigation to href
+        // (No preventDefault here)
+        item.classList.remove('open');        // optional visual close
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    // Optional: close menu when clicking outside (mobile)
+    document.addEventListener('click', (e) => {
+      if (!mq.matches) return;
+      if (!menu.contains(e.target) && !burger.contains(e.target)) {
+        if (document.body.classList.contains('nav-open')) {
+          document.body.classList.remove('nav-open');
+          burger.setAttribute('aria-expanded', 'false');
+        }
+      }
+    });
+  })();
+
+  // Current year for copyright
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Smooth scroll (if not already in your CSS)
+  document.documentElement.style.scrollBehavior = 'smooth';
+
+  (function () {
+    const els = document.querySelectorAll('.fade-up, .reveal');
+    if (!els.length) return;
+
+    // Fallback: if IO not supported, just show everything
+    if (!('IntersectionObserver' in window)) {
+      els.forEach(el => {
+        el.style.opacity = '1';
+        el.style.transform = 'none';
+      });
+      return;
+    }
+
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const el = entry.target;
+          // simple reveal
+          el.style.transition = 'opacity .5s ease, transform .5s ease';
+          el.style.opacity = '1';
+          el.style.transform = 'none';
+          io.unobserve(el);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    els.forEach(el => {
+      // ensure hidden initial state only if JS is active
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(14px)';
+      io.observe(el);
+    });
+  });
+  </script>
+</body>
+</html>

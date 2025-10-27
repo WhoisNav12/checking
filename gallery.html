@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery · Kitchen For Life</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/gallery.css" />
+  </head>
+  <body>
+    <!-- === NAVBAR (reuse exactly) === -->
+    <nav class="navbar" role="navigation" aria-label="Main">
+      <!-- Logo -->
+      <div class="logo">
+            <a href="index.html"><img src="images/KFL - Logo.png" alt="Kitchen For Life logo"></a>
+      </div>
+
+      <!-- Hamburger (mobile only) -->
+      <button
+        class="hamburger"
+        aria-label="Toggle menu"
+        aria-controls="primary-menu"
+        aria-expanded="false"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Menu -->
+      <div id="primary-menu" class="menu" role="menubar">
+        <div class="menu-item">
+          <a href="index.html" role="menuitem">Home</a>
+        </div>
+        <div class="menu-item">
+          <a href="about.html" role="menuitem">About</a>
+        </div>
+        <div class="menu-item has-dropdown">
+          <a
+            class="dropdown-toggle"
+            role="menuitem"
+            aria-haspopup="true"
+            aria-expanded="false"
+            >Services</a
+          >
+          <div class="dropdown" role="menu">
+            <div class="dropdown-inner">
+              <div class="dropdown-column">
+                <a href="services.html"><h4>All Services</h4></a>
+                <a href="kitchen.catalogue.html">Kitchens</a>
+                <a href="wardrobe.catalogue.html">Wardrobes</a>
+                <a href="cabinet.catalogue.html">Vanity Cabinets</a>
+              </div>
+            </div>
+          </div>
+        </div>
+<div class="menu-item">
+  <a href="gallery.html" role="menuitem" class="active" aria-current="page">Gallery</a>
+</div>
+        <div>
+          <a href="contact.html" role="menuitem" class="contact-btn"
+            >Contact</a
+          >
+        </div>
+      </div>
+    </nav>
+
+
+
+<!-- ===== MULTI-ROW GALLERY (Kitchens, Wardrobes, Vanities) ===== -->
+<section class="gallery-rows" aria-label="Gallery">
+   <!-- === Row: Kitchens === -->
+<div class="gallery-row__head">
+  <h2 class="svc-heading svc-heading--brand"><span class="blue">Kitchens</span></h2>
+  <p class="gallery-row__sub">Modern, classic, and minimal layouts tailored to your workflow.</p>
+</div>
+
+<div class="g-carousel" aria-roledescription="carousel">
+  <button class="g-car__nav g-car__nav--prev" aria-label="Previous slide">
+    <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+  </button>
+
+  <div class="g-car__viewport">
+    <ul class="g-car__track">
+      <li class="g-car__slide">
+        <figure class="g-card" data-group="kitchens" data-tags="kitchens minimal island">
+          <div class="g-card__media">
+            <img src="images/k1.png" alt="Matte white handleless kitchen with island" loading="lazy">
+          </div>
+          <figcaption class="g-card__body">
+            <h3 class="g-card__title">White Matte + Oak</h3>
+            <p class="g-card__text">Handleless fronts, waterfall island.</p>
+          </figcaption>
+          <button class="g-card__open" aria-label="Open image"></button>
+        </figure>
+      </li>
+
+      <li class="g-car__slide">
+        <figure class="g-card" data-group="kitchens" data-tags="kitchens modern">
+          <div class="g-card__media">
+            <img src="images/gallery/k2.jpg" alt="Charcoal modern linear kitchen" loading="lazy">
+          </div>
+          <figcaption class="g-card__body">
+            <h3 class="g-card__title">Charcoal Linear</h3>
+            <p class="g-card__text">Long run, pendant trio, hidden pulls.</p>
+          </figcaption>
+          <button class="g-card__open" aria-label="Open image"></button>
+        </figure>
+      </li>
+
+      <li class="g-car__slide">
+        <figure class="g-card" data-group="kitchens" data-tags="kitchens classic">
+          <div class="g-card__media">
+            <img src="images/gallery/k3.jpg" alt="Classic shaker kitchen in warm beige" loading="lazy">
+          </div>
+          <figcaption class="g-card__body">
+            <h3 class="g-card__title">Warm Shaker</h3>
+            <p class="g-card__text">Raised panels, brass hardware.</p>
+          </figcaption>
+          <button class="g-card__open" aria-label="Open image"></button>
+        </figure>
+      </li>
+    </ul>
+  </div>
+
+  <button class="g-car__nav g-car__nav--next" aria-label="Next slide">
+    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+  </button>
+
+  <div class="g-car__dots" role="tablist" aria-label="Slides"></div>
+</div>
+<br>
+
+
+<!-- Wardrobes -->
+<div class="gallery-row__head">
+  <h2 class="svc-heading svc-heading--brand"><span class="red">Wardrobes</span></h2>
+  <p class="gallery-row__sub">Built-in or freestanding systems with configurable interiors.</p>
+</div>
+
+<div class="g-carousel" aria-roledescription="carousel">
+  <button class="g-car__nav g-car__nav--prev" aria-label="Previous slide">
+    <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+  </button>
+
+  <div class="g-car__viewport">
+    <ul class="g-car__track">
+      <li class="g-car__slide">
+        <figure class="g-card" data-group="wardrobes" data-tags="wardrobes minimal">
+          <div class="g-card__media">
+            <img src="images/gallery/w1.jpg" alt="Built-in wardrobe with LED rails" loading="lazy">
+          </div>
+          <figcaption class="g-card__body">
+            <h3 class="g-card__title">Linear Built-In</h3>
+            <p class="g-card__text">LED rails, soft-close drawers.</p>
+          </figcaption>
+          <button class="g-card__open" aria-label="Open image"></button>
+        </figure>
+      </li>
+
+      <li class="g-car__slide">
+        <figure class="g-card" data-group="wardrobes" data-tags="wardrobes classic">
+          <div class="g-card__media">
+            <img src="images/gallery/w2.jpg" alt="Paneled wardrobe with glass doors" loading="lazy">
+          </div>
+          <figcaption class="g-card__body">
+            <h3 class="g-card__title">Glass Front</h3>
+            <p class="g-card__text">Paneled doors, display sections.</p>
+          </figcaption>
+          <button class="g-card__open" aria-label="Open image"></button>
+        </figure>
+      </li>
+
+      <li class="g-car__slide">
+        <figure class="g-card" data-group="wardrobes" data-tags="wardrobes modern">
+          <div class="g-card__media">
+            <img src="images/gallery/w3.jpg" alt="Sliding door wardrobe in matte grey" loading="lazy">
+          </div>
+          <figcaption class="g-card__body">
+            <h3 class="g-card__title">Matte Grey Slide</h3>
+            <p class="g-card__text">Smooth tracks, hidden handles.</p>
+          </figcaption>
+          <button class="g-card__open" aria-label="Open image"></button>
+        </figure>
+      </li>
+    </ul>
+  </div>
+
+  <button class="g-car__nav g-car__nav--next" aria-label="Next slide">
+    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+  </button>
+
+  <div class="g-car__dots" role="tablist" aria-label="Slides"></div>
+</div>
+
+<br>
+
+<!-- Vanities -->
+<div class="gallery-row__head">
+  <h2 class="svc-heading svc-heading--brand"><span class="red">Vanity</span> <span class="blue">Cabinets</span></h2>
+  <p class="gallery-row__sub">Functional and elegant vanities designed for everyday use.</p>
+</div>
+
+<div class="g-carousel" aria-roledescription="carousel">
+  <button class="g-car__nav g-car__nav--prev" aria-label="Previous slide">
+    <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+  </button>
+
+  <div class="g-car__viewport">
+    <ul class="g-car__track">
+      <li class="g-car__slide">
+        <figure class="g-card" data-group="vanities" data-tags="vanities minimal">
+          <div class="g-card__media">
+            <img src="images/gallery/v1.jpg" alt="Minimal floating vanity with integrated sink" loading="lazy">
+          </div>
+          <figcaption class="g-card__body">
+            <h3 class="g-card__title">Floating Minimal</h3>
+            <p class="g-card__text">Wall-hung, integrated basin.</p>
+          </figcaption>
+          <button class="g-card__open" aria-label="Open image"></button>
+        </figure>
+      </li>
+
+      <li class="g-car__slide">
+        <figure class="g-card" data-group="vanities" data-tags="vanities classic">
+          <div class="g-card__media">
+            <img src="images/gallery/v2.jpg" alt="Vanity with marble top and brass" loading="lazy">
+          </div>
+          <figcaption class="g-card__body">
+            <h3 class="g-card__title">Marble Top</h3>
+            <p class="g-card__text">Brass hardware, moisture-resistant.</p>
+          </figcaption>
+          <button class="g-card__open" aria-label="Open image"></button>
+        </figure>
+      </li>
+
+      <li class="g-car__slide">
+        <figure class="g-card" data-group="vanities" data-tags="vanities modern">
+          <div class="g-card__media">
+            <img src="images/gallery/v3.jpg" alt="Contemporary vanity with ribbed texture" loading="lazy">
+          </div>
+          <figcaption class="g-card__body">
+            <h3 class="g-card__title">Ribbed Front</h3>
+            <p class="g-card__text">Textured face, soft edges.</p>
+          </figcaption>
+          <button class="g-card__open" aria-label="Open image"></button>
+        </figure>
+      </li>
+    </ul>
+  </div>
+
+  <button class="g-car__nav g-car__nav--next" aria-label="Next slide">
+    <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+  </button>
+
+  <div class="g-car__dots" role="tablist" aria-label="Slides"></div>
+</div>
+<br>
+
+
+<!-- ===== Gradient CTA (matches Services gradient) ===== -->
+<section class="gallery-cta" aria-label="Book a consultation">
+  <div class="gallery-cta__box">
+    <h2>Ready to design your dream space?</h2>
+    <p>Send your dimensions and inspiration — we’ll reply with a time slot and next steps.</p>
+    <div class="gallery-cta__actions">
+      <a class="c-pill c-pill--dark" href="contact.html"><i class="fa-regular fa-message"></i> Get in Touch</a>
+      <a class="c-pill c-pill--dark" href="tel:+97300000000"><i class="fa-solid fa-phone"></i> Call Us</a>
+      <a class="c-pill c-pill--dark" href="mailto:hello@example.com"><i class="fa-regular fa-envelope"></i> Email</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== LIGHTBOX (reuse once for all rows) ===== -->
+<div class="g-lightbox" aria-hidden="true" role="dialog" aria-label="Image viewer">
+  <button class="g-lb__close" aria-label="Close">&times;</button>
+  <button class="g-lb__prev" aria-label="Previous">&#10094;</button>
+  <img class="g-lb__img" alt="">
+  <button class="g-lb__next" aria-label="Next">&#10095;</button>
+  <p class="g-lb__cap"></p>
+</div>
+
+</section>
+    
+
+    <!-- === Footer === -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="site-footer__inner">
+        <!-- Column 1: Brand -->
+        <div class="footer-col footer-col--brand">
+          <img
+            class="footer-logo"
+            src="images/logo.png"
+            alt="Kitchen For Life logo"
+          />
+          <p class="footer-tagline">Design. Build. Install.</p>
+
+          <address class="footer-address">
+            Building 1234, Road 5678, Manama, Bahrain<br />
+            Sun–Thu: 9:00–18:00
+          </address>
+
+          <div class="footer-social" aria-label="Social links">
+            <a href="#" aria-label="Instagram" class="social-link"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a href="#" aria-label="Facebook" class="social-link"
+              ><i class="fa-brands fa-facebook"></i
+            ></a>
+            <a href="#" aria-label="WhatsApp" class="social-link"
+              ><i class="fa-brands fa-whatsapp"></i
+            ></a>
+          </div>
+        </div>
+
+        <!-- Column 2: Company -->
+        <nav class="footer-col" aria-label="Company">
+          <h4 class="footer-title">Company</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="#">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Column 3: Services -->
+        <nav class="footer-col" aria-label="Services">
+          <h4 class="footer-title">Services</h4>
+          <ul class="footer-links">
+            <li><a href="#kitchens">Kitchens</a></li>
+            <li><a href="#wardrobes">Wardrobes</a></li>
+            <li><a href="#vanities">Vanity Cabinets</a></li>
+          </ul>
+        </nav>
+
+        <!-- Column 4: Contact -->
+        <div class="footer-col">
+          <h4 class="footer-title">Contact</h4>
+          <ul class="footer-links">
+            <li>
+              <a href="tel:+97300000000"
+                ><i class="fa-solid fa-phone"></i> +973 0000 0000</a
+              >
+            </li>
+            <li>
+              <a href="mailto:hello@k4l.example"
+                ><i class="fa-solid fa-envelope"></i> hello@k4l.example</a
+              >
+            </li>
+            <li>
+              <a href="#" target="_blank" rel="noopener"
+                ><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="site-footer__bottom">
+        <p>© <span id="year"></span> Kitchen For Life — Made with ❤ in 🇧🇭</p>
+        <a href="#" class="back-to-top" aria-label="Back to top">
+          <i class="fa-solid fa-arrow-up"></i>
+          <span>Top</span>
+        </a>
+      </div>
+    </footer>
+
+    <script>
+      /* ===== NAVBAR (same behavior as Home) ===== */
+      (function () {
+        const body = document.body;
+        const burger = document.querySelector(".hamburger");
+        const menu = document.getElementById("primary-menu");
+        burger.addEventListener("click", () => {
+          const open = body.classList.toggle("nav-open");
+          burger.setAttribute("aria-expanded", open);
+        });
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && body.classList.contains("nav-open")) {
+            body.classList.remove("nav-open");
+            burger.setAttribute("aria-expanded", "false");
+          }
+        });
+        const mq = window.matchMedia("(max-width: 850px)");
+        menu.addEventListener("click", (e) => {
+          const toggle = e.target.closest(".dropdown-toggle");
+          if (!toggle) return;
+          if (!mq.matches) return;
+          const item = toggle.closest(".has-dropdown");
+          const isOpen = item.classList.contains("open");
+          if (!isOpen) {
+            e.preventDefault();
+            menu
+              .querySelectorAll(".has-dropdown.open")
+              .forEach((el) => el.classList.remove("open"));
+            item.classList.add("open");
+            toggle.setAttribute("aria-expanded", "true");
+          } else {
+            item.classList.remove("open");
+            toggle.setAttribute("aria-expanded", "false");
+          }
+        });
+        document.addEventListener("click", (e) => {
+          if (!mq.matches) return;
+          if (!menu.contains(e.target) && !burger.contains(e.target)) {
+            if (document.body.classList.contains("nav-open")) {
+              document.body.classList.remove("nav-open");
+              burger.setAttribute("aria-expanded", "false");
+            }
+          }
+        });
+      })();
+
+      /* ===== Reveal on scroll ===== */
+      (function () {
+        const els = document.querySelectorAll(".fade-up");
+        if (!("IntersectionObserver" in window)) {
+          els.forEach(
+            (el) => ((el.style.opacity = "1"), (el.style.transform = "none"))
+          );
+          return;
+        }
+        const io = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                const el = entry.target;
+                el.classList.add("visible");
+                io.unobserve(el);
+              }
+            });
+          },
+          { threshold: 0.15 }
+        );
+        els.forEach((el) => io.observe(el));
+      })();
+
+      /* Year + smooth scroll */
+      document.getElementById("year").textContent = new Date().getFullYear();
+      document.documentElement.style.scrollBehavior = "smooth";
+
+
+
+(() => {
+  const $ = (s, sc=document) => sc.querySelector(s);
+  const $$ = (s, sc=document) => Array.from(sc.querySelectorAll(s));
+
+  // Lightbox shared for all rows
+  const lb = $('.g-lightbox');
+  if (!lb) return;
+
+  const lbImg = $('.g-lb__img', lb);
+  const lbCap = $('.g-lb__cap', lb);
+  const bClose = $('.g-lb__close', lb);
+  const bPrev  = $('.g-lb__prev', lb);
+  const bNext  = $('.g-lb__next', lb);
+
+  const cards = $$('.g-card');
+  let current = 0;
+
+  function openAt(i){
+    const visible = cards.filter(c => c.offsetParent !== null);
+    if (!visible.length) return;
+
+    current = (i + visible.length) % visible.length;
+    const fig = visible[current];
+    const img = fig.querySelector('img');
+
+    lbImg.src = img.src;
+    lbImg.alt = img.alt || '';
+    lbCap.textContent = fig.querySelector('.g-card__title')?.textContent || '';
+    lb.classList.add('is-open');
+    lb.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+  function close(){ lb.classList.remove('is-open'); lb.setAttribute('aria-hidden','true'); document.body.style.overflow=''; lbImg.src=''; }
+  function prev(){ openAt(current - 1); }
+  function next(){ openAt(current + 1); }
+
+  $$('.g-card__open').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const visible = cards.filter(c => c.offsetParent !== null);
+      const fig = btn.closest('.g-card');
+      openAt(visible.indexOf(fig));
+    });
+  });
+
+  bClose.addEventListener('click', close);
+  bPrev .addEventListener('click', prev);
+  bNext .addEventListener('click', next);
+  lb.addEventListener('click', e => { if (e.target === lb) close(); });
+  window.addEventListener('keydown', e => {
+    if (!lb.classList.contains('is-open')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft')  prev();
+    if (e.key === 'ArrowRight') next();
+  });
+
+  // Subtle reveal on scroll
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if (en.isIntersecting){
+        en.target.animate(
+          [{opacity:0, transform:'translateY(10px)'},{opacity:1, transform:'translateY(0)'}],
+          {duration:350, easing:'ease-out', fill:'forwards'}
+        );
+        io.unobserve(en.target);
+      }
+    });
+  }, {threshold:.12});
+  $$('.g-card').forEach(c => io.observe(c));
+})();
+
+(function initGalleryCarousels(){
+  const carousels = Array.from(document.querySelectorAll('.g-carousel'));
+  if (!carousels.length) return;
+
+  carousels.forEach((car) => {
+    const track    = car.querySelector('.g-car__track');
+    const slides   = Array.from(car.querySelectorAll('.g-car__slide'));
+    const btnPrev  = car.querySelector('.g-car__nav--prev');
+    const btnNext  = car.querySelector('.g-car__nav--next');
+    const dotsBox  = car.querySelector('.g-car__dots');
+    const viewport = car.querySelector('.g-car__viewport');
+
+    let index = Math.floor(slides.length / 2);
+
+    // dots
+    slides.forEach((_, i) => {
+      const b = document.createElement('button');
+      b.className = 'g-car__dot';
+      b.type = 'button';
+      b.setAttribute('role', 'tab');
+      b.setAttribute('aria-label', `Slide ${i+1}`);
+      b.addEventListener('click', () => goTo(i));
+      dotsBox.appendChild(b);
+    });
+
+    function goTo(i){
+      index = Math.max(0, Math.min(i, slides.length - 1));
+      const target = slides[index];
+
+      // ← robust center calculation that respects viewport padding
+      const cs = getComputedStyle(viewport);
+      const pl = parseFloat(cs.paddingLeft)  || 0;
+      const pr = parseFloat(cs.paddingRight) || 0;
+      const visibleCenter = (viewport.clientWidth - pl - pr) / 2 + pl;
+      const targetCenter  = target.offsetLeft + (target.offsetWidth / 2);
+      const offset = targetCenter - visibleCenter;
+
+      track.style.transform = `translateX(${-offset}px)`;
+
+      slides.forEach((s, idx) => s.classList.toggle('is-center', idx === index));
+      Array.from(dotsBox.children).forEach((d, idx) => d.classList.toggle('is-active', idx === index));
+    }
+
+    // nav
+    btnPrev.addEventListener('click', () => goTo(index - 1));
+    btnNext.addEventListener('click', () => goTo(index + 1));
+
+    // keyboard
+    car.tabIndex = 0;
+    car.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft')  goTo(index - 1);
+      if (e.key === 'ArrowRight') goTo(index + 1);
+    });
+
+    // drag / swipe (unchanged)
+    let startX = 0, currentX = 0, dragging = false;
+    function onDown(e){
+      dragging = true;
+      startX = (e.touches ? e.touches[0].clientX : e.clientX);
+      currentX = startX;
+      track.style.transition = 'none';
+    }
+    function onMove(e){
+      if (!dragging) return;
+      const x = (e.touches ? e.touches[0].clientX : e.clientX);
+      const dx = x - startX;
+      // move relative to current centered position
+      const m = track.style.transform.match(/-?\d+(\.\d+)?/);
+      const base = m ? parseFloat(m[0]) : 0;
+      track.style.transform = `translateX(${base + dx}px)`;
+      currentX = x;
+    }
+    function onUp(){
+      if (!dragging) return;
+      dragging = false;
+      track.style.transition = ''; // restore CSS easing
+      const dx = currentX - startX;
+      const threshold = 40;
+      if (dx > threshold)      goTo(index - 1);
+      else if (dx < -threshold) goTo(index + 1);
+      else goTo(index);
+    }
+    viewport.addEventListener('mousedown', onDown);
+    viewport.addEventListener('mousemove', onMove);
+    document.addEventListener('mouseup', onUp);
+    viewport.addEventListener('touchstart', onDown, {passive:true});
+    viewport.addEventListener('touchmove', onMove, {passive:true});
+    viewport.addEventListener('touchend', onUp);
+
+    // keep alignment on resize
+    window.addEventListener('resize', () => goTo(index));
+
+    // re-center after images load (prevents early misalignment on mobile)
+    slides.forEach(slide => {
+      const img = slide.querySelector('img');
+      if (!img) return;
+      if (img.complete) return;                // already loaded
+      img.addEventListener('load', () => goTo(index), { once:true });
+      img.addEventListener('error', () => goTo(index), { once:true });
+    });
+
+    // initial
+    goTo(index);
+  });
+})();
+
+
+(function () {
+  // 0) Auto-tag common gallery blocks so we don't edit HTML
+  const autoTargets = [
+    '.gallery-rows .gallery-row__head',
+    '.g-carousel',
+    '.gallery-cta',
+
+  ];
+  autoTargets.forEach(sel => {
+    document.querySelectorAll(sel).forEach(el => el.classList.add('fade-up'));
+  });
+
+  const els = Array.from(document.querySelectorAll('.fade-up'));
+  if (!els.length) {
+    document.body.classList.add('page-ready');
+    return;
+  }
+
+  // Helper: is element currently in view?
+  const inViewNow = (el, threshold = 0.15) => {
+    const r = el.getBoundingClientRect();
+    const vh = window.innerHeight || document.documentElement.clientHeight;
+    return (r.top <= vh * (1 - threshold) && r.bottom >= vh * threshold);
+  };
+
+  // Staggered reveal
+  function reveal(el, i){
+    el.style.animationDelay = (i != null ? (i * 90) : 0) + 'ms';
+    el.classList.add('is-visible');
+  }
+
+  // 1) On load: reveal anything already in view (hero area, first row head, first carousel, navbar)
+  const initial = [];
+  els.forEach(el => { if (inViewNow(el, 0.15)) initial.push(el); });
+  initial.forEach((el, i) => reveal(el, i));
+
+  // 2) IO for the rest
+  if ('IntersectionObserver' in window){
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting){
+          const el = entry.target;
+          const idx = els.indexOf(el);
+          reveal(el, Math.max(0, idx - initial.length)); // gentle stagger after initial group
+          io.unobserve(el);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    els.forEach(el => { if (!el.classList.contains('is-visible')) io.observe(el); });
+  } else {
+    els.forEach((el, i) => reveal(el, i));
+  }
+
+  // 3) Lift the night wash overlay right after scheduling initial reveals
+  requestAnimationFrame(() => {
+    requestAnimationFrame(() => document.body.classList.add('page-ready'));
+  });
+})();
+    </script>
+  </body>
+</html>

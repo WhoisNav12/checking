@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact · Kitchen For Life</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/contact.css" />
+  </head>
+  <body>
+    <!-- === NAVBAR (reuse exactly) === -->
+    <nav class="navbar" role="navigation" aria-label="Main">
+  <!-- Logo -->
+  <div class="logo">
+      <a href="index.html"><img src="images/KFL - Logo.png" alt="Kitchen For Life logo"></a>
+  </div>
+
+  <!-- Hamburger (mobile only) -->
+  <button class="hamburger" aria-label="Toggle menu" aria-controls="primary-menu" aria-expanded="false">
+    <span class="bar"></span>
+    <span class="bar"></span>
+    <span class="bar"></span>
+  </button>
+
+  <!-- Menu -->
+  <div id="primary-menu" class="menu" role="menubar">
+    <div class="menu-item"><a href="index.html" role="menuitem" >Home</a></div>
+    <div class="menu-item"><a href="about.html" role="menuitem">About</a></div>
+    <div class="menu-item has-dropdown">
+      <a class="dropdown-toggle" role="menuitem" aria-haspopup="true" aria-expanded="false">Services</a>
+      <div class="dropdown" role="menu">
+        <div class="dropdown-inner">
+          <div class="dropdown-column">
+             <a href="services.html"><h4>All Services</h4></a>
+            <a href="kitchen.catalogue.html">Kitchens</a>
+            <a href="wardrobe.catalogue.html">Wardrobes</a>
+            <a href="cabinet.catalogue.html">Vanity Cabinets</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="menu-item"><a href="gallery.html" role="menuitem">Gallery</a></div>
+        <div><a href="contact.html" role="menuitem" class="is-active contact-btn">Contact</a></div>
+    
+
+
+  </div>
+</nav>
+
+    <!-- === HERO === -->
+    <section class="contact-hero fade-up">
+      <h1 class="svc-heading">
+        Let’s <span>Talk</span> About Your
+        <span class="offer">Dream Kitchen</span>
+      </h1>
+      <p class="svc-sub">
+        Tell us what you have in mind — our team will reach out and help turn it
+        into reality.
+      </p>
+    </section>
+
+    <!-- === CONTACT SECTION === -->
+    <section class="contact-section fade-up" aria-label="Contact form">
+      <div class="contact-wrapper">
+        <!-- Left column -->
+        <div class="contact-info">
+          <h2 class="contact-title">Get In Touch</h2>
+          <p>
+            Whether it’s a full remodel or a single custom cabinet, we’d love to
+            hear your ideas.
+          </p>
+
+          <ul class="info-list">
+            <li><i class="fa-solid fa-phone"></i> +973 0000 0000</li>
+            <li><i class="fa-solid fa-envelope"></i> hello@k4l.example</li>
+            <li>
+              <i class="fa-solid fa-location-dot"></i> Building 1234, Road 5678,
+              Manama – Bahrain
+            </li>
+          </ul>
+
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" aria-label="WhatsApp" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
+         </div>
+        </div>
+
+        <!-- Right column -->
+        <form id="contactForm" class="contact-form">
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input
+                id="name"
+                name="name"
+                type="text"
+                required
+                placeholder="Your name"
+              />
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                required
+                placeholder="you@example.com"
+              />
+            </div>
+            <div class="form-field">
+              <label for="phone">Phone</label>
+              <input
+                id="phone"
+                name="phone"
+                type="tel"
+                placeholder="+973 0000 0000"
+              />
+            </div>
+            <div class="form-field">
+              <label for="service">Service</label>
+              <select id="service" name="service" required>
+                <option value="">Select a service</option>
+                <option>Kitchens</option>
+                <option>Wardrobes</option>
+                <option>Vanities</option>
+              </select>
+            </div>
+            <div class="form-field full">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                required
+                placeholder="Tell us about your project..."
+              ></textarea>
+            </div>
+          </div>
+
+          <button class="btn-primary" type="submit">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+          <p class="submit-note">
+            By submitting, you agree to be contacted about your inquiry.
+          </p>
+
+          <div class="form-toast" role="status" aria-live="polite" hidden>
+            <i class="fa-solid fa-circle-check"></i> Thanks! We’ll get back to
+            you shortly.
+          </div>
+        </form>
+      </div>
+    </section>
+
+<!-- === CTA BAND === -->
+    <section class="cta-band fade-up">
+  <div class="cta-band__inner">
+    <div class="cta-band__top">
+      <h3 class="cta-band__title">Prefer visiting us in person?</h3>
+      <a
+        href="https://maps.app.goo.gl/AepiUuNBBDRDHmaz6"
+        target="_blank"
+        rel="noopener"
+        class="pill pill--dark"
+      >
+        <i class="fa-solid fa-location-dot"></i>
+        View on Map
+      </a>
+    </div>
+
+    <!-- Map INSIDE the box -->
+    <div class="cta-map">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3579.874638984725!2d50.555779775198666!3d26.200755977078746!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e49af089218cfc7%3A0xdb3b953b596eeced!2sKitchen%20for%20Life!5e0!3m2!1sen!2sbh!4v1761209213314!5m2!1sen!2sbh"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Kitchen For Life on Google Maps"
+      ></iframe>
+    </div>
+  </div>
+</section>
+
+      <!-- === Footer === -->
+<footer class="site-footer" role="contentinfo">
+  <div class="site-footer__inner">
+    <!-- Column 1: Brand -->
+    <div class="footer-col footer-col--brand">
+      <img class="footer-logo" src="images/logo.png" alt="Kitchen For Life logo">
+      <p class="footer-tagline">Design. Build. Install.</p>
+
+      <address class="footer-address">
+        Building 1234, Road 5678, Manama, Bahrain<br>
+        Sun–Thu: 9:00–18:00
+      </address>
+
+      <div class="footer-social" aria-label="Social links">
+        <a href="#" aria-label="Instagram" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" aria-label="WhatsApp" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <!-- Column 2: Company -->
+    <nav class="footer-col" aria-label="Company">
+      <h4 class="footer-title">Company</h4>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Column 3: Services -->
+    <nav class="footer-col" aria-label="Services">
+      <h4 class="footer-title">Services</h4>
+      <ul class="footer-links">
+        <li><a href="#kitchens">Kitchens</a></li>
+        <li><a href="#wardrobes">Wardrobes</a></li>
+        <li><a href="#vanities">Vanity Cabinets</a></li>
+      </ul>
+    </nav>
+
+    <!-- Column 4: Contact -->
+    <div class="footer-col">
+      <h4 class="footer-title">Contact</h4>
+      <ul class="footer-links">
+        <li><a href="tel:+97300000000"><i class="fa-solid fa-phone"></i> +973 0000 0000</a></li>
+        <li><a href="mailto:hello@k4l.example"><i class="fa-solid fa-envelope"></i> hello@k4l.example</a></li>
+        <li><a href="#" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="site-footer__bottom">
+    <p>© <span id="year"></span> Kitchen For Life — Made with ❤ in 🇧🇭</p>
+    <a href="#" class="back-to-top" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+      <span>Top</span>
+    </a>
+  </div>
+</footer>
+
+    <script>
+      /* ===== NAVBAR (same behavior as Home) ===== */
+      (function () {
+        const body = document.body;
+        const burger = document.querySelector(".hamburger");
+        const menu = document.getElementById("primary-menu");
+        burger.addEventListener("click", () => {
+          const open = body.classList.toggle("nav-open");
+          burger.setAttribute("aria-expanded", open);
+        });
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && body.classList.contains("nav-open")) {
+            body.classList.remove("nav-open");
+            burger.setAttribute("aria-expanded", "false");
+          }
+        });
+        const mq = window.matchMedia("(max-width: 850px)");
+        menu.addEventListener("click", (e) => {
+          const toggle = e.target.closest(".dropdown-toggle");
+          if (!toggle) return;
+          if (!mq.matches) return;
+          const item = toggle.closest(".has-dropdown");
+          const isOpen = item.classList.contains("open");
+          if (!isOpen) {
+            e.preventDefault();
+            menu
+              .querySelectorAll(".has-dropdown.open")
+              .forEach((el) => el.classList.remove("open"));
+            item.classList.add("open");
+            toggle.setAttribute("aria-expanded", "true");
+          } else {
+            item.classList.remove("open");
+            toggle.setAttribute("aria-expanded", "false");
+          }
+        });
+        document.addEventListener("click", (e) => {
+          if (!mq.matches) return;
+          if (!menu.contains(e.target) && !burger.contains(e.target)) {
+            if (document.body.classList.contains("nav-open")) {
+              document.body.classList.remove("nav-open");
+              burger.setAttribute("aria-expanded", "false");
+            }
+          }
+        });
+      })();
+
+/* ===== Night fade-up: on-load + on-scroll (no header/footer) ===== */
+(function () {
+  // Auto-tag only the content sections (no navbar, no footer)
+  const autoTargets = [
+    '.contact-hero',
+    '.contact-section',
+    '.cta-band',
+    '.map-section'
+  ];
+  autoTargets.forEach(sel => {
+    document.querySelectorAll(sel).forEach(el => el.classList.add('fade-up'));
+  });
+
+  // Gather all fade-up elements except inside header/footer
+  const els = Array.from(document.querySelectorAll('.fade-up'))
+    .filter(el => !el.closest('.navbar') && !el.closest('.site-footer'));
+
+  if (!els.length) {
+    document.body.classList.add('page-ready');
+    return;
+  }
+
+  const inViewNow = (el, threshold = 0.15) => {
+    const r = el.getBoundingClientRect();
+    const vh = window.innerHeight || document.documentElement.clientHeight;
+    return (r.top <= vh * (1 - threshold) && r.bottom >= vh * threshold);
+  };
+
+  function reveal(el, i){
+    el.style.animationDelay = (i != null ? (i * 90) : 0) + 'ms';
+    el.classList.add('is-visible');
+  }
+
+  // On load: reveal whatever is already visible (hero usually)
+  const initial = [];
+  els.forEach(el => { if (inViewNow(el, 0.15)) initial.push(el); });
+  initial.forEach((el, i) => reveal(el, i));
+
+  // Scroll-based reveal
+  if ('IntersectionObserver' in window){
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting){
+          const el = entry.target;
+          const idx = els.indexOf(el);
+          reveal(el, Math.max(0, idx - initial.length));
+          io.unobserve(el);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    els.forEach(el => { if (!el.classList.contains('is-visible')) io.observe(el); });
+  } else {
+    els.forEach((el, i) => reveal(el, i));
+  }
+
+  // Lift the night wash overlay once initial reveals are done
+  requestAnimationFrame(() => {
+    requestAnimationFrame(() => document.body.classList.add('page-ready'));
+  });
+})();
+
+      /* ===== Contact form (validation + mailto + toast) ===== */
+      (function () {
+        const form = document.getElementById("contactForm");
+        if (!form) return;
+        const toast = form.querySelector(".form-toast");
+        const btn = form.querySelector(".btn-primary");
+
+        const showErr = (el, msg) => {
+          const wrap = el.closest(".form-field");
+          if (!wrap) return;
+          wrap.querySelector(".error-msg").textContent = msg || "";
+          el.setAttribute("aria-invalid", msg ? "true" : "false");
+        };
+        const validate = () => {
+          let ok = true;
+          ["name", "email", "service", "message"].forEach((id) => {
+            const el = form.querySelector("#" + id);
+            if (!el.value.trim()) {
+              showErr(el, "This field is required");
+              ok = false;
+            } else showErr(el, "");
+          });
+          const email = form.querySelector("#email");
+          if (email.value) {
+            const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!re.test(email.value)) {
+              showErr(email, "Enter a valid email");
+              ok = false;
+            }
+          }
+          const hp = form.querySelector(".hp-field");
+          if (hp.value.trim() !== "") ok = false;
+          return ok;
+        };
+        const showToast = () => {
+          if (!toast) return;
+          toast.hidden = false;
+          requestAnimationFrame(() => toast.classList.add("is-visible"));
+          setTimeout(() => {
+            toast.classList.remove("is-visible");
+            setTimeout(() => (toast.hidden = true), 300);
+          }, 4800);
+        };
+
+        form.addEventListener("submit", (e) => {
+          e.preventDefault();
+          if (!validate()) return;
+
+          btn.classList.add("is-sending");
+          btn.disabled = true;
+
+          const data = new FormData(form);
+          const name = data.get("name") || "";
+          const email = data.get("email") || "";
+          const phone = data.get("phone") || "";
+          const service = data.get("service") || "";
+          const message = data.get("message") || "";
+
+          const to = "hello@k4l.example";
+          const subject = encodeURIComponent(
+            `New inquiry: ${service} — ${name}`
+          );
+          const body = encodeURIComponent(
+            `Name: ${name}
+Email: ${email}
+Phone: ${phone}
+Service: ${service}
+
+Message:
+${message}`
+          );
+
+          setTimeout(() => {
+            window.location.href = `mailto:${to}?subject=${subject}&body=${body}`;
+            btn.classList.remove("is-sending");
+            btn.disabled = false;
+            form.reset();
+            showToast();
+          }, 360);
+        });
+      })();
+
+      /* Year + smooth scroll */
+      document.getElementById("year").textContent = new Date().getFullYear();
+      document.documentElement.style.scrollBehavior = "smooth";
+    </script>
+  </body>
+</html>

@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/kitchencatalogue.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Wardrobe Catalogues — Kitchen For Life</title>
+</head>
+<body>
+  <!-- Navbar (reuse exactly) -->
+  <nav class="navbar" role="navigation" aria-label="Main">
+    <!-- Logo -->
+    <div class="logo">
+      <a href="index.html"><img src="images/KFL - Logo.png" alt="Kitchen For Life logo"></a>
+    </div>
+
+    <!-- Hamburger (mobile only) -->
+    <button class="hamburger" aria-label="Toggle menu" aria-controls="primary-menu" aria-expanded="false">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+
+    <!-- Menu -->
+    <div id="primary-menu" class="menu" role="menubar">
+      <div class="menu-item"><a href="index.html" role="menuitem">Home</a></div>
+      <div class="menu-item"><a href="about.html" role="menuitem">About</a></div>
+      <div class="menu-item has-dropdown">
+        <a class="dropdown-toggle active" role="menuitem" aria-haspopup="true" aria-expanded="false">Services</a>
+        <div class="dropdown" role="menu">
+          <div class="dropdown-inner">
+            <div class="dropdown-column">
+              <a href="services.html"><h4>All Services</h4></a>
+              <a href="kitchen.catalogue.html">Kitchens</a>
+              <a href="wardrobe.catalogue.html">Wardrobes</a>
+              <a href="cabinet.catalogue.html">Vanity Cabinets</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="menu-item"><a href="gallery.html" role="menuitem">Gallery</a></div>
+      <div><a href="contact.html" role="menuitem" class="contact-btn">Contact</a></div>
+    </div>
+  </nav>
+
+  <section class="catalog-hero fade-up" aria-label="Wardrobe catalogues intro">
+    <div class="catalog-hero__inner">
+      <h1 class="catalog-hero__title">Wardrobe Catalogues</h1>
+      <p class="catalog-hero__sub">
+        Explore elegant wardrobe designs tailored for every space — combining smart storage, premium finishes, and everyday comfort.
+      </p>
+    </div>
+  </section>
+
+  <!-- Filters -->
+  <div class="catalog-filters fade-up" role="tablist" aria-label="Wardrobe catalogue filters">
+    <button class="pill is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+    <button class="pill" data-filter="sliding" role="tab">Sliding</button>
+    <button class="pill" data-filter="hinged" role="tab">Hinged</button>
+    <button class="pill" data-filter="walkin" role="tab">Walk-In</button>
+    <button class="pill" data-filter="corner" role="tab">Corner</button>
+    <button class="pill" data-filter="glass" role="tab">Glass</button>
+  </div>
+
+  <!-- Grid -->
+  <section class="catalog-grid fade-up" aria-label="Wardrobe catalogue list">
+    <!-- Sliding -->
+    <article class="catalog-card" data-cat="sliding modern">
+      <div class="catalog-card__media">
+        <img src="images/KC1.png" alt="Sliding wardrobe with matte panels and integrated lighting">
+      </div>
+      <div class="catalog-card__body">
+        <h3 class="catalog-card__title">Sleek Sliding</h3>
+        <p class="catalog-card__text">
+          Space-saving sliding doors with soft-close rails, matte or glass finishes, and LED profiles for a clean look.
+        </p>
+        <div class="catalog-card__foot">
+          <a class="pill pill--dark" href="pdf/wardrobe-sliding-sleek.pdf" target="_blank" rel="noopener">View Catalogue</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Hinged -->
+    <article class="catalog-card" data-cat="hinged classic">
+      <div class="catalog-card__media">
+        <img src="images/KC2.png" alt="Hinged wardrobe with framed doors and premium handles">
+      </div>
+      <div class="catalog-card__body">
+        <h3 class="catalog-card__title">Heritage Hinged</h3>
+        <p class="catalog-card__text">
+          Timeless framed doors, premium hardware, and customizable interiors — crafted for everyday durability.
+        </p>
+        <div class="catalog-card__foot">
+          <a class="pill pill--dark" href="pdf/wardrobe-hinged-heritage.pdf" target="_blank" rel="noopener">View Catalogue</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Walk-In -->
+    <article class="catalog-card" data-cat="walkin glass modern">
+      <div class="catalog-card__media">
+        <img src="images/KC3.png" alt="Walk-in wardrobe with open shelves and glass dividers">
+      </div>
+      <div class="catalog-card__body">
+        <h3 class="catalog-card__title">Signature Walk-In</h3>
+        <p class="catalog-card__text">
+          Boutique-style layouts with open shelving, drawers, and accent lighting — designed for visibility and access.
+        </p>
+        <div class="catalog-card__foot">
+          <a class="pill pill--dark" href="pdf/wardrobe-walkin-signature.pdf" target="_blank" rel="noopener">View Catalogue</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Corner -->
+    <article class="catalog-card" data-cat="corner hinged">
+      <div class="catalog-card__media">
+        <img src="images/KC4.png" alt="Corner wardrobe using L-shaped configuration for small rooms">
+      </div>
+      <div class="catalog-card__body">
+        <h3 class="catalog-card__title">Smart Corner</h3>
+        <p class="catalog-card__text">
+          L-shaped modules that unlock tricky corners — pull-outs, carousels, and hanging systems to maximize every inch.
+        </p>
+        <div class="catalog-card__foot">
+          <a class="pill pill--dark" href="pdf/wardrobe-corner-smart.pdf" target="_blank" rel="noopener">View Catalogue</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Glass -->
+    <article class="catalog-card" data-cat="glass sliding modern">
+      <div class="catalog-card__media">
+        <img src="images/KC5.png" alt="Glass-front wardrobe with smoked glass doors and slim frames">
+      </div>
+      <div class="catalog-card__body">
+        <h3 class="catalog-card__title">Glass Showcase</h3>
+        <p class="catalog-card__text">
+          Smoked or clear glass fronts with slim frames — showcase your collection with a gallery-like feel.
+        </p>
+        <div class="catalog-card__foot">
+          <a class="pill pill--dark" href="pdf/wardrobe-glass-showcase.pdf" target="_blank" rel="noopener">View Catalogue</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Modular (multi-tag so it appears under several filters) -->
+    <article class="catalog-card" data-cat="hinged sliding walkin corner glass">
+      <div class="catalog-card__media">
+        <img src="images/KC6.png" alt="Modular wardrobe system with mixed doors and accessories">
+      </div>
+      <div class="catalog-card__body">
+        <h3 class="catalog-card__title">Modular System</h3>
+        <p class="catalog-card__text">
+          Mix-and-match modules, pull-outs, shoe racks, and mirrors — configure layouts for rooms of any size.
+        </p>
+        <div class="catalog-card__foot">
+          <a class="pill pill--dark" href="pdf/wardrobe-modular-system.pdf" target="_blank" rel="noopener">View Catalogue</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <!-- === Footer === -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="site-footer__inner">
+      <!-- Column 1: Brand -->
+      <div class="footer-col footer-col--brand">
+        <img class="footer-logo" src="images/logo.png" alt="Kitchen For Life logo">
+        <p class="footer-tagline">Design. Build. Install.</p>
+
+        <address class="footer-address">
+          Building 1234, Road 5678, Manama, Bahrain<br>
+          Sun–Thu: 9:00–18:00
+        </address>
+
+        <div class="footer-social" aria-label="Social links">
+          <a href="#" aria-label="Instagram" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" aria-label="WhatsApp" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <!-- Column 2: Company -->
+      <nav class="footer-col" aria-label="Company">
+        <h4 class="footer-title">Company</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="#">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Column 3: Services -->
+      <nav class="footer-col" aria-label="Services">
+        <h4 class="footer-title">Services</h4>
+        <ul class="footer-links">
+          <li><a href="#kitchens">Kitchens</a></li>
+          <li><a href="#wardrobes">Wardrobes</a></li>
+          <li><a href="#vanities">Vanity Cabinets</a></li>
+        </ul>
+      </nav>
+
+      <!-- Column 4: Contact -->
+      <div class="footer-col">
+        <h4 class="footer-title">Contact</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+97300000000"><i class="fa-solid fa-phone"></i> +973 0000 0000</a></li>
+          <li><a href="mailto:hello@k4l.example"><i class="fa-solid fa-envelope"></i> hello@k4l.example</a></li>
+          <li><a href="#" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="site-footer__bottom">
+      <p>© <span id="year"></span> Kitchen For Life — Made with ❤️ in 🇧🇭</p>
+      <a href="#" class="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+        <span>Top</span>
+      </a>
+    </div>
+  </footer>
+
+  <script>
+  (() => {
+    // Filter logic
+    const filterBar = document.querySelector('.catalog-filters');
+    const cards = Array.from(document.querySelectorAll('.catalog-card'));
+    filterBar.addEventListener('click', (e) => {
+      const btn = e.target.closest('.pill');
+      if (!btn) return;
+
+      // Active state
+      filterBar.querySelectorAll('.pill').forEach(b => b.classList.remove('is-active'));
+      btn.classList.add('is-active');
+
+      const key = btn.dataset.filter;
+      cards.forEach(card => {
+        if (key === 'all') { card.style.display = ''; return; }
+        const cats = (card.dataset.cat || '').toLowerCase().split(/\s+/);
+        card.style.display = cats.includes(key) ? '' : 'none';
+      });
+    });
+
+    // Simple fade-up on reveal
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('is-visible');
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.fade-up').forEach(el => io.observe(el));
+  })();
+
+  (function(){
+    const body   = document.body;
+    const burger = document.querySelector('.hamburger');
+    const menu   = document.getElementById('primary-menu');
+
+    // Toggle whole menu (mobile)
+    burger.addEventListener('click', () => {
+      const open = body.classList.toggle('nav-open');
+      burger.setAttribute('aria-expanded', open);
+    });
+
+    // Close on ESC
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && body.classList.contains('nav-open')) {
+        body.classList.remove('nav-open');
+        burger.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    // Mobile accordion for dropdowns — first tap opens, second tap navigates
+    const mq = window.matchMedia('(max-width: 850px)');
+    menu.addEventListener('click', (e) => {
+      const toggle = e.target.closest('.dropdown-toggle');
+      if (!toggle) return;            // Not the Services toggle
+
+      if (!mq.matches) {
+        // Desktop: let it behave like a normal link
+        return;
+      }
+
+      const item   = toggle.closest('.has-dropdown');
+      const isOpen = item.classList.contains('open');
+
+      if (!isOpen) {
+        // FIRST TAP (closed): open the accordion, don't navigate
+        e.preventDefault();
+        // Optionally close any other open dropdowns
+        menu.querySelectorAll('.has-dropdown.open').forEach(el => {
+          if (el !== item) el.classList.remove('open');
+        });
+        item.classList.add('open');
+        toggle.setAttribute('aria-expanded', 'true');
+      } else {
+        // SECOND TAP (already open): allow navigation to href
+        // (No preventDefault here)
+        item.classList.remove('open');        // optional visual close
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    // Optional: close menu when clicking outside (mobile)
+    document.addEventListener('click', (e) => {
+      if (!mq.matches) return;
+      if (!menu.contains(e.target) && !burger.contains(e.target)) {
+        if (document.body.classList.contains('nav-open')) {
+          document.body.classList.remove('nav-open');
+          burger.setAttribute('aria-expanded', 'false');
+        }
+      }
+    });
+  })();
+
+  // Current year for copyright
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Smooth scroll (if not already in your CSS)
+  document.documentElement.style.scrollBehavior = 'smooth';
+
+  (function () {
+    const els = document.querySelectorAll('.fade-up, .reveal');
+    if (!els.length) return;
+
+    // Fallback: if IO not supported, just show everything
+    if (!('IntersectionObserver' in window)) {
+      els.forEach(el => {
+        el.style.opacity = '1';
+        el.style.transform = 'none';
+      });
+      return;
+    }
+
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const el = entry.target;
+          // simple reveal
+          el.style.transition = 'opacity .5s ease, transform .5s ease';
+          el.style.opacity = '1';
+          el.style.transform = 'none';
+          io.unobserve(el);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    els.forEach(el => {
+      // ensure hidden initial state only if JS is active
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(14px)';
+      io.observe(el);
+    });
+  });
+  </script>
+</body>
+</html>

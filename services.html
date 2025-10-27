@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Services · Kitchen For Life</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/services.css">
+      <!-- ===== FAVICON ===== -->
+    <link rel="icon" type="image/png" sizes="32x32" href="images/KFL-favicon32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/KFL-favicon16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/KFL-favicon180.png">
+    <link rel="manifest" href="images/site.webmanifest">
+    <meta name="theme-color" content="#5397b6">
+</head>
+<body>
+
+  <!-- Navbar (reuse exactly) -->
+<nav class="navbar" role="navigation" aria-label="Main">
+  <!-- Logo -->
+  <div class="logo">
+        <a href="index.html"><img src="images/KFL - Logo.png" alt="Kitchen For Life logo"></a>
+  </div>
+
+  <!-- Hamburger (mobile only) -->
+  <button class="hamburger" aria-label="Toggle menu" aria-controls="primary-menu" aria-expanded="false">
+    <span class="bar"></span>
+    <span class="bar"></span>
+    <span class="bar"></span>
+  </button>
+
+  <!-- Menu -->
+  <div id="primary-menu" class="menu" role="menubar">
+    <div class="menu-item"><a href="index.html" role="menuitem">Home</a></div>
+    <div class="menu-item"><a href="about.html" role="menuitem">About</a></div>
+    <div class="menu-item has-dropdown">
+      <a class="dropdown-toggle active" role="menuitem" aria-haspopup="true" aria-expanded="false">Services</a>
+      <div class="dropdown" role="menu">
+        <div class="dropdown-inner">
+          <div class="dropdown-column">
+             <a href="services.html"><h4>All Services</h4></a>
+            <a href="kitchen.catalogue.html">Kitchens</a>
+            <a href="wardrobe.catalogue.html">Wardrobes</a>
+            <a href="cabinet.catalogue.html">Vanity Cabinets</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="menu-item"><a href="gallery.html" role="menuitem">Gallery</a></div>
+        <div><a href="contact.html" role="menuitem" class="contact-btn">Contact</a></div>
+    
+
+
+  </div>
+</nav>
+
+  <!-- === KEEPING THIS HERO EXACTLY === -->
+  <section class="services-hero fade-up">
+    <div class="services-hero__inner">
+      <h1 class="services-hero__title">Design. Build. Install.</h1>
+      <p class="services-hero__sub">
+        From concept to completion — premium kitchens, wardrobes, and vanities tailored to your space.
+      </p>
+    </div>
+  </section>
+<br>
+
+  <!-- What we make (3 products) -->
+   <h2 class="svc-heading fade-up"><span class="red">Products</span> & <span class="blue">Services</span></h2>
+  <section class="svc-products fade-up" aria-label="Our Products">
+    <div class="svc-products__grid">
+      <!-- Kitchens -->
+      <article class="svc-product" id="kitchens">
+        <div class="svc-product__media">
+          <img src="images/k2.png" alt="Bespoke modern kitchen">
+        </div>
+        <div class="svc-product__body">
+          <h3 class="svc-product__title">Kitchens</h3>
+          <p class="svc-product__text">
+            Functional, minimal or classic — we design around your lifestyle: workflow, storage, lighting, and appliances.
+          </p>
+
+          <div class="svc-product__links">
+            <a class="pill pill--dark" href="contact.html">View Catalog</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Vanities -->
+      <article class="svc-product" id="vanities">
+        <div class="svc-product__media">
+          <img src="images/v1.png" alt="Minimal vanity cabinet">
+        </div>
+        <div class="svc-product__body">
+          <h3 class="svc-product__title">Vanity Cabinets</h3>
+          <p class="svc-product__text">
+            Moisture-resistant materials, smart compartments, and a clean aesthetic to elevate your bathroom.
+          </p>
+
+          <div class="svc-product__links">
+            <a class="pill pill--dark" href="contact.html">View Catalog</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Wardrobes -->
+      <article class="svc-product" id="wardrobes">
+        <div class="svc-product__media">
+          <img src="images/w1.png" alt="Built-in wardrobe solution">
+        </div>
+        <div class="svc-product__body">
+          <h3 class="svc-product__title">Wardrobes</h3>
+          <p class="svc-product__text">
+            Built-in or freestanding systems with configurable interiors — maximize space and keep everything in reach.
+          </p>
+
+          <div class="svc-product__links">
+            <a class="pill pill--dark" href="contact.html">View Catalog</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+<br>
+
+  <!-- 3-step panel: Design • Manufacture • Install -->
+  <h2 class="svc-heading fade-up"><span class="red">We</span> Handle it <span class="blue">All</span></h2>
+  <section class="svc-steps3 fade-up" aria-label="Design · Manufacture · Install">
+  <div class="svc-steps3__panel">
+
+
+    <!-- dotted flow line (desktop only) -->
+    <div class="svc-steps3__flow" aria-hidden="true"></div>
+
+    <ul class="svc-steps3__grid">
+      <!-- Step 1 -->
+      <li class="step3">
+        <div class="step3__art">
+          <i class="fa-solid fa-pen-ruler" aria-hidden="true"></i>
+        </div>
+        <h3 class="step3__title">Design</h3>
+        <p class="step3__text">
+          We map your layout, materials, and appliances—then build a realistic 3D design you can edit with us.
+        </p>
+      </li>
+
+      <!-- Step 2 -->
+      <li class="step3">
+        <div class="step3__art">
+          <i class="fa-solid fa-industry" aria-hidden="true"></i>
+        </div>
+        <h3 class="step3__title">Build</h3>
+        <p class="step3__text">
+          Precision production with trusted partners, quality checks, and logistics handled end-to-end.
+        </p>
+      </li>
+
+      <!-- Step 3 -->
+      <li class="step3">
+        <div class="step3__art">
+          <i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i>
+        </div>
+        <h3 class="step3__title">Install</h3>
+        <p class="step3__text">
+          On-site assembly, alignment, finishing, and handover—plus care tips and after-service.
+        </p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<br>
+<br>
+  <!-- Featured work teaser (pushes to Gallery) -->
+<h2 class="svc-heading fade-up"><span class="red">Projects</span> Done <span class="blue">Recently</span></h2>
+
+<section class="svc-featured fade-up" aria-label="Featured Projects">
+  <div class="k4l-carousel" aria-roledescription="carousel">
+    <button class="k4l-car__nav k4l-car__nav--prev" aria-label="Previous slide">
+      <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+    </button>
+
+    <div class="k4l-car__viewport">
+      <ul class="k4l-car__track">
+        <li class="k4l-car__slide" aria-roledescription="slide">
+          <a class="svc-shot" href="gallery.html#kitchens">
+            <img src="images/k6.png" alt="Contemporary kitchen project">
+            <span class="svc-shot__label">Kitchens</span>
+          </a>
+        </li>
+
+        <li class="k4l-car__slide" aria-roledescription="slide">
+          <a class="svc-shot" href="gallery.html#vanities">
+            <img src="images/v2.png" alt="Vanity cabinet project">
+            <span class="svc-shot__label">Vanities</span>
+          </a>
+        </li>
+
+        <li class="k4l-car__slide" aria-roledescription="slide">
+          <a class="svc-shot" href="gallery.html#wardrobes">
+            <img src="images/w2.png" alt="Wardrobe project">
+            <span class="svc-shot__label">Wardrobes</span>
+          </a>
+        </li>
+
+        <li class="k4l-car__slide" aria-roledescription="slide">
+          <a class="svc-shot" href="gallery.html#wardrobes">
+            <img src="images/w1.png" alt="Wardrobe project">
+            <span class="svc-shot__label">Wardrobes</span>
+          </a>
+        </li>
+
+        <li class="k4l-car__slide" aria-roledescription="slide">
+          <a class="svc-shot" href="gallery.html#vanities">
+            <img src="images/v1.png" alt="Vanity cabinet project">
+            <span class="svc-shot__label">Vanities</span>
+          </a>
+        </li>
+        <li class="k4l-car__slide" aria-roledescription="slide">
+          <a class="svc-shot" href="gallery.html#kitchens">
+            <img src="images/k4.png" alt="Contemporary kitchen project">
+            <span class="svc-shot__label">Kitchens</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <button class="k4l-car__nav k4l-car__nav--next" aria-label="Next slide">
+      <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+    </button>
+
+    <div class="k4l-car__dots" role="tablist" aria-label="Slides"></div>
+  </div>
+
+  <div class="svc-featured__head">
+    <a class="pill" href="gallery.html">Browse Full Gallery</a>
+  </div>
+</section>
+<br>
+
+  <!-- Contact-first CTA -->
+  <section class="svc-cta fade-up" aria-label="Contact">
+    <div class="svc-cta__box">
+      <h1><span class>Ready</span> to start?</h1>
+      <p>We’ll reply with a timeslot and what to prepare for the meeting.</p>
+      <div class="svc-cta__actions">
+        <a class="c-pill c-pill--dark" href="contact.html"><i class="fa-regular fa-message"></i> Get in Touch</a>
+        <a class="c-pill c-pill--dark" href="tel:+97300000000"><i class="fa-solid fa-phone"></i> Call Us</a>
+        <a class="c-pill c-pill--dark" href="mailto:hello@example.com"><i class="fa-regular fa-envelope"></i> Email</a>
+        <!-- Optional: WhatsApp deep link -->
+        <!-- <a class="pill" href="https://wa.me/973XXXXXXXX"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a> -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick FAQs (shipping abroad etc.) -->
+  <section class="svc-faq fade-up" aria-label="FAQs">
+    <h2 class="svc-section-title">FAQs</h2>
+    <div class="faq">
+      <details>
+        <summary>How long does the full process take?</summary>
+        <p>Typical kitchens run 4–8 weeks from final approval to installation, depending on scope and supplier capacity.</p>
+      </details>
+      <details>
+        <summary>Do you handle shipping and customs from suppliers abroad?</summary>
+        <p>Yes. We coordinate manufacturing, shipping, and customs so everything arrives in Bahrain ready to install.</p>
+      </details>
+      <details>
+        <summary>Can you work with my existing appliances or layout?</summary>
+        <p>Absolutely. We’ll design around existing services and appliances where it makes sense — or propose upgrades.</p>
+      </details>
+      <details>
+        <summary>What should I bring to the first meeting?</summary>
+        <p>Approximate dimensions, inspiration photos, and any appliance preferences (brand/sizes). We’ll handle the rest.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- === Footer === -->
+<footer class="site-footer" role="contentinfo">
+  <div class="site-footer__inner">
+    <!-- Column 1: Brand -->
+    <div class="footer-col footer-col--brand">
+      <img class="footer-logo" src="images/logo.png" alt="Kitchen For Life logo">
+      <p class="footer-tagline">Design. Build. Install.</p>
+
+      <address class="footer-address">
+        Building 1234, Road 5678, Manama, Bahrain<br>
+        Sun–Thu: 9:00–18:00
+      </address>
+
+      <div class="footer-social" aria-label="Social links">
+        <a href="#" aria-label="Instagram" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" aria-label="WhatsApp" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <!-- Column 2: Company -->
+    <nav class="footer-col" aria-label="Company">
+      <h4 class="footer-title">Company</h4>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Column 3: Services -->
+    <nav class="footer-col" aria-label="Services">
+      <h4 class="footer-title">Services</h4>
+      <ul class="footer-links">
+        <li><a href="#kitchens">Kitchens</a></li>
+        <li><a href="#wardrobes">Wardrobes</a></li>
+        <li><a href="#vanities">Vanity Cabinets</a></li>
+      </ul>
+    </nav>
+
+    <!-- Column 4: Contact -->
+    <div class="footer-col">
+      <h4 class="footer-title">Contact</h4>
+      <ul class="footer-links">
+        <li><a href="tel:+97300000000"><i class="fa-solid fa-phone"></i> +973 0000 0000</a></li>
+        <li><a href="mailto:hello@k4l.example"><i class="fa-solid fa-envelope"></i> hello@k4l.example</a></li>
+        <li><a href="#" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="site-footer__bottom">
+    <p>© <span id="year"></span> Kitchen For Life — Made with ❤ in 🇧🇭</p>
+    <a href="#" class="back-to-top" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+      <span>Top</span>
+    </a>
+  </div>
+</footer>
+
+
+ <script>
+(function(){
+  const body   = document.body;
+  const burger = document.querySelector('.hamburger');
+  const menu   = document.getElementById('primary-menu');
+
+  // Toggle whole menu (mobile)
+  burger.addEventListener('click', () => {
+    const open = body.classList.toggle('nav-open');
+    burger.setAttribute('aria-expanded', open);
+  });
+
+  // Close on ESC
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && body.classList.contains('nav-open')) {
+      body.classList.remove('nav-open');
+      burger.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  // Mobile accordion for dropdowns — first tap opens, second tap navigates
+  const mq = window.matchMedia('(max-width: 850px)');
+  menu.addEventListener('click', (e) => {
+    const toggle = e.target.closest('.dropdown-toggle');
+    if (!toggle) return;            // Not the Services toggle
+
+    if (!mq.matches) {
+      // Desktop: let it behave like a normal link
+      return;
+    }
+
+    const item   = toggle.closest('.has-dropdown');
+    const isOpen = item.classList.contains('open');
+
+    if (!isOpen) {
+      // FIRST TAP (closed): open the accordion, don't navigate
+      e.preventDefault();
+      // Optionally close any other open dropdowns
+      menu.querySelectorAll('.has-dropdown.open').forEach(el => {
+        if (el !== item) el.classList.remove('open');
+      });
+      item.classList.add('open');
+      toggle.setAttribute('aria-expanded', 'true');
+    } else {
+      // SECOND TAP (already open): allow navigation to href
+      // (No preventDefault here)
+      item.classList.remove('open');        // optional visual close
+      toggle.setAttribute('aria-expanded', 'false');
+      // If you prefer to keep it open until navigation, remove the two lines above.
+    }
+  });
+
+  // Optional: close menu when clicking outside (mobile)
+  document.addEventListener('click', (e) => {
+    if (!mq.matches) return;
+    if (!menu.contains(e.target) && !burger.contains(e.target)) {
+      if (document.body.classList.contains('nav-open')) {
+        document.body.classList.remove('nav-open');
+        burger.setAttribute('aria-expanded', 'false');
+      }
+    }
+  });
+})();
+
+// Current year for copyright
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Smooth scroll (if not already in your CSS)
+  document.documentElement.style.scrollBehavior = 'smooth';
+
+ // Night fade-up: reveal above-the-fold on load, then IO for the rest
+(function () {
+  const els = Array.from(document.querySelectorAll('.fade-up'));
+  if (!els.length) {
+    document.body.classList.add('page-ready');
+    return;
+  }
+
+  const inViewNow = (el, threshold = 0.15) => {
+    const r = el.getBoundingClientRect();
+    const vh = window.innerHeight || document.documentElement.clientHeight;
+    const visible = r.top <= vh * (1 - threshold) && r.bottom >= vh * threshold;
+    return visible;
+  };
+
+  // Stagger helper
+  function reveal(el, i){
+    el.style.animationDelay = (i != null ? (i * 90) : 0) + 'ms';
+    el.classList.add('is-visible');
+  }
+
+  // 1) On load: reveal anything currently in view (hero, navbar area, etc.)
+  const initial = [];
+  els.forEach((el) => { if (inViewNow(el, 0.15)) initial.push(el); });
+  initial.forEach((el, i) => reveal(el, i));
+
+  // 2) IntersectionObserver for the rest
+  if ('IntersectionObserver' in window){
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting){
+          const el = entry.target;
+          // small stagger per element group based on document order
+          const idx = els.indexOf(el);
+          reveal(el, Math.max(0, idx - initial.length));
+          io.unobserve(el);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    els.forEach(el => { if (!el.classList.contains('is-visible')) io.observe(el); });
+  } else {
+    // Fallback: just reveal all
+    els.forEach((el, i) => reveal(el, i));
+  }
+
+  // Lift the night wash once the initial group is scheduled
+  requestAnimationFrame(() => {
+    requestAnimationFrame(() => {
+      document.body.classList.add('page-ready');
+    });
+  });
+
+  // Keep things tidy on resize (optional)
+  window.addEventListener('resize', () => {
+    // no-op: IO handles it; this is here if you later add dynamic content
+  });
+})();
+
+/* ===== Featured Carousel JS ===== */
+(function(){
+  const car = document.querySelector('.k4l-carousel');
+  if (!car) return;
+
+  const track   = car.querySelector('.k4l-car__track');
+  const slides  = Array.from(car.querySelectorAll('.k4l-car__slide'));
+  const btnPrev = car.querySelector('.k4l-car__nav--prev');
+  const btnNext = car.querySelector('.k4l-car__nav--next');
+  const dotsBox = car.querySelector('.k4l-car__dots');
+
+  let index = 0;
+
+  // build dots
+  slides.forEach((_, i) => {
+    const b = document.createElement('button');
+    b.className = 'k4l-car__dot';
+    b.type = 'button';
+    b.setAttribute('role', 'tab');
+    b.setAttribute('aria-label', `Slide ${i+1}`);
+    b.addEventListener('click', () => goTo(i));
+    dotsBox.appendChild(b);
+  });
+
+  function clamp(n, min, max){ return Math.max(min, Math.min(n, max)); }
+
+  function goTo(i){
+  index = Math.max(0, Math.min(i, slides.length - 1));
+
+  const viewport = car.querySelector('.k4l-car__viewport');
+  const target   = slides[index];
+
+  // how far the target slide's center is from the viewport center
+  const offset =
+    target.offsetLeft + (target.offsetWidth / 2) - (viewport.clientWidth / 2);
+
+  track.style.transform = `translateX(${-offset}px)`;
+
+  // visual state
+  slides.forEach((s, idx) => s.classList.toggle('is-center', idx === index));
+  Array.from(dotsBox.children).forEach((d, idx) => d.classList.toggle('is-active', idx === index));
+}
+
+// initial: start with the middle slide centered
+goTo(Math.floor(slides.length / 2));
+
+// keep alignment on resize
+window.addEventListener('resize', () => goTo(index));
+
+
+  btnPrev.addEventListener('click', () => goTo(index - 1));
+  btnNext.addEventListener('click', () => goTo(index + 1));
+
+  // keyboard
+  car.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft')  goTo(index - 1);
+    if (e.key === 'ArrowRight') goTo(index + 1);
+  });
+  car.tabIndex = 0; // focusable for keyboard control
+
+  // touch / drag
+  let startX = 0, currentX = 0, dragging = false;
+  const viewport = car.querySelector('.k4l-car__viewport');
+
+  function onDown(e){
+    dragging = true;
+    startX = (e.touches ? e.touches[0].clientX : e.clientX);
+    currentX = startX;
+    track.style.transition = 'none';
+  }
+  function onMove(e){
+    if (!dragging) return;
+    const x = (e.touches ? e.touches[0].clientX : e.clientX);
+    const dx = x - startX;
+    currentX = x;
+    const base = track.style.transform.match(/-?\d+(\.\d+)?/);
+    // live drag from current index
+    const colWidth = track.querySelector('.k4l-car__slide').getBoundingClientRect().width;
+    const gap = parseFloat(getComputedStyle(track).gap) || 0;
+    const baseOffset = (colWidth + gap) * index * -1;
+    track.style.transform = `translateX(${baseOffset + dx}px)`;
+  }
+  function onUp(){
+    if (!dragging) return;
+    dragging = false;
+    track.style.transition = ''; // back to CSS
+    const dx = currentX - startX;
+    const threshold = 40; // swipe sensitivity
+    if (dx > threshold)      goTo(index - 1);
+    else if (dx < -threshold) goTo(index + 1);
+    else goTo(index); // snap back
+  }
+
+  viewport.addEventListener('mousedown', onDown);
+  viewport.addEventListener('mousemove', onMove);
+  document.addEventListener('mouseup', onUp);
+  viewport.addEventListener('touchstart', onDown, {passive:true});
+  viewport.addEventListener('touchmove', onMove, {passive:true});
+  viewport.addEventListener('touchend', onUp);
+
+  // initial
+  goTo(1); // start with the middle slide emphasized if 3 slides
+  window.addEventListener('resize', () => goTo(index)); // keep alignment on resize
+})();
+
+
+
+
+
+</script>
+
+</body>
+</html>

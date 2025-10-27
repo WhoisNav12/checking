@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kitchen For Life</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/index.css">
+  
+</head>
+<body>
+
+   <!-- Navbar (reuse exactly) -->
+<nav class="navbar" role="navigation" aria-label="Main">
+  <!-- Logo -->
+  <div class="logo">
+    <a href="index.html"><img src="images/KFL - Logo.png" alt="Kitchen For Life logo"></a>
+  </div>
+
+  <!-- Hamburger (mobile only) -->
+  <button class="hamburger" aria-label="Toggle menu" aria-controls="primary-menu" aria-expanded="false">
+    <span class="bar"></span>
+    <span class="bar"></span>
+    <span class="bar"></span>
+  </button>
+
+  <!-- Menu -->
+  <div id="primary-menu" class="menu" role="menubar">
+    <div class="menu-item"><a href="index.html" role="menuitem" class="active">Home</a></div>
+    <div class="menu-item"><a href="about.html" role="menuitem">About</a></div>
+    <div class="menu-item has-dropdown">
+      <a class="dropdown-toggle" role="menuitem" aria-haspopup="true" aria-expanded="false">Services</a>
+      <div class="dropdown" role="menu">
+        <div class="dropdown-inner">
+          <div class="dropdown-column">
+             <a href="services.html"><h4>All Services</h4></a>
+            <a href="kitchen.catalogue.html">Kitchens</a>
+            <a href="wardrobe.catalogue.html">Wardrobes</a>
+            <a href="cabinet.catalogue.html">Vanity Cabinets</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="menu-item"><a href="gallery.html" role="menuitem">Gallery</a></div>
+        <div><a href="contact.html" role="menuitem" class="contact-btn">Contact</a></div>
+    
+
+
+  </div>
+</nav>
+
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <h1 class="hero-title">
+        Looking For Your New <br><span>Kitchen</span><span class="question">?</span>
+      </h1>
+
+      <div class="hero-box">
+        <p class="hero-line">Designed for life.</p>
+        <p class="hero-line">Built to inspire</p>
+        <button class="hero-btn">Explore Now</button>
+      </div>
+    </div>
+
+    <div class="hero-media">
+      <img src="images/background image2.png" alt="Minimal kitchen interior" />
+    </div>
+  </div>
+</section>
+
+<section class="k4l-intro">
+  <div class="k4l-intro__col k4l-intro__col--left">
+    <h1 class="k4l-intro__title reveal">
+      Crafting <span class="accent">Spaces</span>,<br>
+      Creating <span class="secondary">Memories</span>
+    </h1>
+
+    <p class="k4l-intro__text reveal">
+      For over two decades, we’ve been transforming houses into homes with our commitment to
+      exceptional design and meticulous craftsmanship. Every project is a collaboration, every detail
+      matters, and every client becomes part of our family. Made with ❤️ in &#x1F1E7;&#x1F1ED;
+    </p>
+
+    <a href="#" class="k4l-btn reveal">Explore More</a>
+  </div>
+
+  <div class="k4l-intro__col k4l-intro__col--right">
+    <div class="k4l-stats">
+      <article class="k4l-stat reveal" data-reveal-delay="0ms">
+        <div class="k4l-stat__num secondary" data-count-to="600">600+</div>
+        <div class="k4l-stat__label">Clients</div>
+      </article>
+
+      <article class="k4l-stat reveal" data-reveal-delay="80ms">
+        <div class="k4l-stat__num accent" data-count-to="20">20+</div>
+        <div class="k4l-stat__label">Years Experience</div>
+      </article>
+
+      <article class="k4l-stat reveal" data-reveal-delay="160ms">
+        <div class="k4l-stat__num accent" data-count-to="99">99%</div>
+        <div class="k4l-stat__label">Client Satisfactory</div>
+      </article>
+
+      <article class="k4l-stat reveal" data-reveal-delay="240ms">
+        <div class="k4l-stat__num secondary" data-count-to="400">400+</div>
+        <div class="k4l-stat__label">Projects Completed</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<h2 class="svc-heading fade-up">What We <span>Offer</span><spam class="offer">?</spam></h2>
+<p class="svc-sub fade-up">Tailor-made solutions for every space — kitchens, wardrobes, and vanities built around your lifestyle.</p>
+
+ <!-- What we make (3 products) -->
+  <section class="svc-products fade-up" aria-label="Our Products">
+    <div class="svc-products__grid">
+      <!-- Kitchens -->
+      <article class="svc-product" id="kitchens">
+        <div class="svc-product__media">
+          <img src="images/k2.png" alt="Bespoke modern kitchen">
+        </div>
+        <div class="svc-product__body">
+          <h3 class="svc-product__title">Kitchens</h3>
+          <p class="svc-product__text">
+            Functional, minimal or classic — we design around your lifestyle: workflow, storage, lighting, and appliances.
+          </p>
+          <div class="svc-product__links">
+            <a class="pill pill--dark" href="contact.html">View Catalog</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Vanities -->
+      <article class="svc-product" id="vanities">
+        <div class="svc-product__media">
+          <img src="images/v1.png" alt="Minimal vanity cabinet">
+        </div>
+        <div class="svc-product__body">
+          <h3 class="svc-product__title">Vanity Cabinets</h3>
+          <p class="svc-product__text">
+            Moisture-resistant materials, smart compartments, and a clean aesthetic to elevate your bathroom.
+          </p>
+          <div class="svc-product__links">
+            <a class="pill pill--dark" href="contact.html">View Catalog</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Wardrobes -->
+      <article class="svc-product" id="wardrobes">
+        <div class="svc-product__media">
+          <img src="images/w1.png" alt="Built-in wardrobe solution">
+        </div>
+        <div class="svc-product__body">
+          <h3 class="svc-product__title">Wardrobes</h3>
+          <p class="svc-product__text">
+            Built-in or freestanding systems with configurable interiors — maximize space and keep everything in reach.
+          </p>
+          <div class="svc-product__links">
+            <a class="pill pill--dark" href="contact.html">View Catalog</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="k4l-testimonials fade-up" aria-label="Client testimonials">
+  <div class="k4l-testimonials__head">
+    <h2 class="svc-heading">What Our <span>Clients</span> Say<spam class="offer">?</spam></h2>
+    <p class="k4l-testimonials__sub">Real homes. Real stories. Built with care in Bahrain.</p>
+  </div>
+
+  <div class="k4l-testimonials__grid">
+    <!-- Testimonial 1 -->
+    <figure class="k4l-tcard reveal">
+      <blockquote>
+        “From concept to install, the team delivered exactly what we imagined — even better!”
+      </blockquote>
+      <figcaption class="k4l-tcard__foot">
+        <img class="k4l-tcard__avatar" src="images/client1.png" alt="Mariam A.">
+        <div>
+          <div class="k4l-tcard__name">Mariam A.</div>
+          <div class="k4l-tcard__meta">Riffa · Modern Kitchen</div>
+        </div>
+      </figcaption>
+    </figure>
+
+    <!-- Testimonial 2 -->
+    <figure class="k4l-tcard reveal" data-reveal-delay="80ms">
+      <blockquote>
+        “They handled everything — design, materials, and installation — perfectly on time.”
+      </blockquote>
+      <figcaption class="k4l-tcard__foot">
+        <img class="k4l-tcard__avatar" src="images/client2.png" alt="Hassan & Noor">
+        <div>
+          <div class="k4l-tcard__name">Hassan & Noor</div>
+          <div class="k4l-tcard__meta">Muharraq · Family Kitchen</div>
+        </div>
+      </figcaption>
+    </figure>
+
+    <!-- Testimonial 3 -->
+    <figure class="k4l-tcard reveal" data-reveal-delay="160ms">
+      <blockquote>
+        “Excellent craftsmanship and a smooth process — our new kitchen feels like home.”
+      </blockquote>
+      <figcaption class="k4l-tcard__foot">
+        <img class="k4l-tcard__avatar" src="images/client1.png" alt="J. Fernandes">
+        <div>
+          <div class="k4l-tcard__name">J. Fernandes</div>
+          <div class="k4l-tcard__meta">Saar · Galley Kitchen</div>
+        </div>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- === Call-to-Action band === -->
+<section class="cta-band" aria-label="Get a quote">
+  <div class="cta-band__inner">
+    <h3 class="cta-band__title">Ready to design your dream kitchen?</h3>
+    <a class="c-pill c-pill--dark" href="contact.html" aria-label="Request a quote">Get In Touch</a>
+  </div>
+</section>
+
+<!-- === Footer === -->
+<footer class="site-footer" role="contentinfo">
+  <div class="site-footer__inner">
+    <!-- Column 1: Brand -->
+    <div class="footer-col footer-col--brand">
+      <img class="footer-logo" src="images/logo.png" alt="Kitchen For Life logo">
+      <p class="footer-tagline">Design. Build. Install.</p>
+
+      <address class="footer-address">
+        Building 1234, Road 5678, Manama, Bahrain<br>
+        Sun–Thu: 9:00–18:00
+      </address>
+
+      <div class="footer-social" aria-label="Social links">
+        <a href="#" aria-label="Instagram" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Facebook" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#" aria-label="WhatsApp" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <!-- Column 2: Company -->
+    <nav class="footer-col" aria-label="Company">
+      <h4 class="footer-title">Company</h4>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="#">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Column 3: Services -->
+    <nav class="footer-col" aria-label="Services">
+      <h4 class="footer-title">Services</h4>
+      <ul class="footer-links">
+        <li><a href="#kitchens">Kitchens</a></li>
+        <li><a href="#wardrobes">Wardrobes</a></li>
+        <li><a href="#vanities">Vanity Cabinets</a></li>
+      </ul>
+    </nav>
+
+    <!-- Column 4: Contact -->
+    <div class="footer-col">
+      <h4 class="footer-title">Contact</h4>
+      <ul class="footer-links">
+        <li><a href="tel:+97300000000"><i class="fa-solid fa-phone"></i> +973 0000 0000</a></li>
+        <li><a href="mailto:hello@k4l.example"><i class="fa-solid fa-envelope"></i> hello@k4l.example</a></li>
+        <li><a href="#" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="site-footer__bottom">
+    <p>© <span id="year"></span> Kitchen For Life — Made with ❤️ in 🇧🇭</p>
+    <a href="#" class="back-to-top" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+      <span>Top</span>
+    </a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const body   = document.body;
+  const burger = document.querySelector('.hamburger');
+  const menu   = document.getElementById('primary-menu');
+
+  // Toggle whole menu (mobile)
+  burger.addEventListener('click', () => {
+    const open = body.classList.toggle('nav-open');
+    burger.setAttribute('aria-expanded', open);
+  });
+
+  // Close on ESC
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && body.classList.contains('nav-open')) {
+      body.classList.remove('nav-open');
+      burger.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  // Mobile accordion for dropdowns — first tap opens, second tap navigates
+  const mq = window.matchMedia('(max-width: 850px)');
+  menu.addEventListener('click', (e) => {
+    const toggle = e.target.closest('.dropdown-toggle');
+    if (!toggle) return;            // Not the Services toggle
+
+    if (!mq.matches) {
+      // Desktop: let it behave like a normal link
+      return;
+    }
+
+    const item   = toggle.closest('.has-dropdown');
+    const isOpen = item.classList.contains('open');
+
+    if (!isOpen) {
+      // FIRST TAP (closed): open the accordion, don't navigate
+      e.preventDefault();
+      // Optionally close any other open dropdowns
+      menu.querySelectorAll('.has-dropdown.open').forEach(el => {
+        if (el !== item) el.classList.remove('open');
+      });
+      item.classList.add('open');
+      toggle.setAttribute('aria-expanded', 'true');
+    } else {
+      // SECOND TAP (already open): allow navigation to href
+      // (No preventDefault here)
+      item.classList.remove('open');        // optional visual close
+      toggle.setAttribute('aria-expanded', 'false');
+      // If you prefer to keep it open until navigation, remove the two lines above.
+    }
+  });
+
+  // Optional: close menu when clicking outside (mobile)
+  document.addEventListener('click', (e) => {
+    if (!mq.matches) return;
+    if (!menu.contains(e.target) && !burger.contains(e.target)) {
+      if (document.body.classList.contains('nav-open')) {
+        document.body.classList.remove('nav-open');
+        burger.setAttribute('aria-expanded', 'false');
+      }
+    }
+  });
+})();
+
+  const fadeElements = document.querySelectorAll('.fade-up');
+
+  const appearOptions = {
+    threshold: 0.2
+  };
+
+  const appearOnScroll = new IntersectionObserver(function(entries, observer) {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    });
+  }, appearOptions);
+
+  fadeElements.forEach(el => {
+    appearOnScroll.observe(el);
+  });
+
+   (function () {
+    // Guard: if reduced motion, reveal everything immediately.
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('.reveal').forEach(el => el.classList.add('is-visible'));
+      return;
+    }
+
+    const io = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const el = entry.target;
+
+          // Optional per-element delay via data attribute
+          const delay = el.getAttribute('data-reveal-delay');
+          if (delay) el.style.transitionDelay = delay;
+
+          el.classList.add('is-visible');
+          obs.unobserve(el); // run once
+        }
+      });
+    }, {
+      root: null,
+      threshold: 0.15,
+      rootMargin: '0px 0px -10% 0px' // reveal a bit before fully in view
+    });
+
+    // Observe all reveal elements inside this section
+    document.querySelectorAll('.k4l-intro .reveal').forEach(el => io.observe(el));
+  })();
+    (function () {
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // === Helpers ===
+    const easeOutCubic = t => 1 - Math.pow(1 - t, 3);
+
+    function parseParts(str) {
+      // Keep any prefix/suffix like "+" or "%"
+      const m = String(str).trim().match(/^(\D*)\s*([0-9]*\.?[0-9]+)\s*(\D*)$/);
+      if (!m) return { prefix: '', value: 0, suffix: '', decimals: 0 };
+      const [, prefix, num, suffix] = m;
+      const decimals = (num.split('.')[1] || '').length;
+      return { prefix, value: parseFloat(num), suffix, decimals };
+    }
+
+    function formatNumber(n, decimals) {
+      const fixed = decimals > 0 ? n.toFixed(decimals) : Math.round(n).toString();
+      // Add basic thousand separators
+      const parts = fixed.split('.');
+      parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+      return parts.join('.');
+    }
+
+    function animateCount(el, toValue, suffix = '', prefix = '', decimals = 0, duration = 1500) {
+      if (reduceMotion) {
+        el.textContent = `${prefix}${formatNumber(toValue, decimals)}${suffix}`;
+        return;
+      }
+      const start = 0;
+      const startTime = performance.now();
+
+      function tick(now) {
+        const t = Math.min(1, (now - startTime) / duration);
+        const eased = easeOutCubic(t);
+        const current = start + (toValue - start) * eased;
+        el.textContent = `${prefix}${formatNumber(current, decimals)}${suffix}`;
+        if (t < 1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    }
+
+    // === Intersection Observer for reveal + count ===
+    if (reduceMotion) {
+      document.querySelectorAll('.reveal').forEach(el => el.classList.add('is-visible'));
+      document.querySelectorAll('.k4l-intro .k4l-stat__num').forEach(numEl => {
+        const explicit = numEl.getAttribute('data-count-to');
+        const { prefix, value, suffix, decimals } = parseParts(numEl.textContent);
+        const target = explicit ? parseFloat(explicit) : value;
+        animateCount(numEl, target, suffix, prefix, decimals, 0);
+      });
+      return;
+    }
+
+    const io = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+
+        // 1) Reveal
+        entry.target.querySelectorAll('.reveal').forEach(el => {
+          const delay = el.getAttribute('data-reveal-delay');
+          if (delay) el.style.transitionDelay = delay;
+          el.classList.add('is-visible');
+        });
+
+        // 2) Count-up (only numbers inside this section)
+        entry.target.querySelectorAll('.k4l-stat__num').forEach(numEl => {
+          // Avoid double runs
+          if (numEl.dataset.counted === '1') return;
+          numEl.dataset.counted = '1';
+
+          const explicit = numEl.getAttribute('data-count-to');
+          const parts = parseParts(numEl.textContent);
+          const target = explicit ? parseFloat(explicit) : parts.value;
+
+          // If target is not a number, skip
+          if (isNaN(target)) return;
+
+          animateCount(
+            numEl,
+            target,
+            parts.suffix,
+            parts.prefix,
+            parts.decimals,
+            1500 // duration in ms
+          );
+        });
+
+        obs.unobserve(entry.target); // run once per section
+      });
+    }, { threshold: 0.2, rootMargin: '0px 0px -10% 0px' });
+
+    // Observe just the section (so we can stagger/reveal everything within)
+    const section = document.querySelector('.k4l-intro');
+    if (section) {
+      io.observe(section);
+    }
+  })();
+
+    // Current year for copyright
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Smooth scroll (if not already in your CSS)
+  document.documentElement.style.scrollBehavior = 'smooth';
+
+  (function () {
+  const els = document.querySelectorAll('.fade-up, .reveal');
+  if (!els.length) return;
+
+  // Fallback: if IO not supported, just show everything
+  if (!('IntersectionObserver' in window)) {
+    els.forEach(el => {
+      el.style.opacity = '1';
+      el.style.transform = 'none';
+    });
+    return;
+  }
+
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const el = entry.target;
+        // simple reveal
+        el.style.transition = 'opacity .5s ease, transform .5s ease';
+        el.style.opacity = '1';
+        el.style.transform = 'none';
+        io.unobserve(el);
+      }
+    });
+  }, { threshold: 0.15 });
+
+  els.forEach(el => {
+    // ensure hidden initial state only if JS is active
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(14px)';
+    io.observe(el);
+  });
+})();
+document.addEventListener('DOMContentLoaded', function () {
+  const testimonials = document.querySelector('.k4l-testimonials');
+  const cta = document.querySelector('.cta-band');
+
+  // Mark children to animate (no HTML edits needed)
+  function mark(section, selectors) {
+    if (!section) return;
+    const nodes = selectors.flatMap(sel => Array.from(section.querySelectorAll(sel)));
+    const unique = [...new Set(nodes)]; // de-dup
+
+    unique.forEach((el, i) => {
+      el.setAttribute('data-animate', '');
+      const attrDelay = el.getAttribute('data-reveal-delay');
+      el.style.setProperty('--reveal-delay', attrDelay ? attrDelay.trim() : `${i * 100}ms`);
+    });
+  }
+
+  // Which elements in each section should fade up?
+  mark(testimonials, [
+    '.k4l-testimonials__head > *',
+    '.k4l-tcard'
+  ]);
+  mark(cta, [
+    '.cta-band__inner > *'
+  ]);
+
+  function revealSection(sec) {
+    if (!sec) return;
+    sec.classList.add('is-inview');
+    requestAnimationFrame(() => {
+      sec.querySelectorAll('[data-animate]').forEach(n => n.classList.add('in'));
+    });
+  }
+
+  // Observer that also works when things are almost fully in view
+  function makeObserver() {
+    if (!('IntersectionObserver' in window)) return null;
+    return new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          revealSection(entry.target);
+          obs.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.05,          // trigger early
+      rootMargin: '0px 0px -10% 0px' // reveal before the bottom fully reaches viewport
+    });
+  }
+
+  const io = makeObserver();
+
+  if (io) {
+    if (testimonials) io.observe(testimonials);
+    if (cta) io.observe(cta);
+  } else {
+    // Fallback: just show them if IO isn't supported
+    revealSection(testimonials);
+    revealSection(cta);
+  }
+});
+</script>
+
+</body>
+</html>
